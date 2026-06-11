@@ -1007,7 +1007,6 @@ p1 <- ggplot(data = NationE, aes(x = factor(No), y = Median, ymin = Q1, ymax = Q
 
 p1
 
-# 过滤数据（只保留 serum_total <= 20 的观测值）
 Nation_pred_filtered <- Nation_pred %>% filter(serum_total <= 25)
 
 p2 <- ggplot(Nation_pred_filtered, aes(x = ID, y = serum_total)) + 
